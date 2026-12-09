@@ -3,6 +3,9 @@
 import nexusPainel from '../assets/nexus-painel.webp';
 import nexusMedicao from '../assets/nexus-medicao.webp';
 import nexusPonto from '../assets/nexus-ponto-celular.webp';
+import opusPainel from '../assets/opus-painel.webp';
+import opusGantt from '../assets/opus-projeto-gantt.webp';
+import opusEstoque from '../assets/opus-estoque-celular.webp';
 
 export const PRODUTOS = [
   {
@@ -78,7 +81,11 @@ export const PRODUTOS = [
       { titulo: 'Faturamento', itens: ['Registro de NFS-e e NF-e', 'Conferência de tributos e retenções', 'Financeiro e controle de recebimentos'] },
       { titulo: 'Gestão', itens: ['Permissões por perfil', 'Auditoria de alterações', 'Central de ajuda e treinamento no sistema'] },
     ],
-    telas: [],
+    telas: [
+      { src: opusPainel, alt: 'Painel inicial do P8 Opus com o fluxo integrado', legenda: 'Painel inicial com o fluxo do orçamento ao faturamento' },
+      { src: opusGantt, alt: 'Projeto com cronograma em Gantt', legenda: 'Projeto com cronograma em Gantt, orçado × realizado e lucro projetado' },
+      { src: opusEstoque, alt: 'Estoque pelo celular', legenda: 'Estoque e entrada por XML também pelo celular' },
+    ],
   },
   {
     slug: 'crm-contab',
