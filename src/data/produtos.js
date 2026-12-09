@@ -3,6 +3,9 @@
 import nexusPainel from '../assets/nexus-painel.webp';
 import nexusMedicao from '../assets/nexus-medicao.webp';
 import nexusPonto from '../assets/nexus-ponto-celular.webp';
+import crmFunil from '../assets/crm-funil.webp';
+import crmPainel from '../assets/crm-painel.webp';
+import crmCelular from '../assets/crm-funil-celular.webp';
 import opusPainel from '../assets/opus-painel.webp';
 import opusGantt from '../assets/opus-projeto-gantt.webp';
 import opusEstoque from '../assets/opus-estoque-celular.webp';
@@ -57,7 +60,11 @@ export const PRODUTOS = [
       { titulo: 'Prospecção', itens: ['Captação por CNAE, cidade e estado', 'Rotas de visita em mapa', 'Distribuição de leads para vendedores'] },
       { titulo: 'Gestão', itens: ['Várias unidades na mesma conta', 'Permissões por papel', 'Registro de alterações'] },
     ],
-    telas: [],
+    telas: [
+      { src: crmFunil, alt: 'Funil de vendas do P8 CRM em quadro', legenda: 'Funil em quadro com valores, contatos e retornos de cada negociação' },
+      { src: crmPainel, alt: 'Painel de indicadores do P8 CRM', legenda: 'Painel com taxa de conversão, pipeline e funil por etapa' },
+      { src: crmCelular, alt: 'P8 CRM no celular', legenda: 'O funil no celular, com ligação e WhatsApp a um toque' },
+    ],
   },
   {
     slug: 'p8-opus',
