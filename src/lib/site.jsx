@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import {
   Beef, Truck, Car, Activity, Stethoscope, Smile, Pill, Bed, Bike, Sofa,
-  Shirt, TreePine, HardHat, Wrench, Glasses, PawPrint, ShoppingCart, Route, Forklift, Kanban, Landmark,
+  Shirt, TreePine, HardHat, Wrench, Glasses, PawPrint, ShoppingCart, Route, Forklift, Kanban, Landmark, Factory,
 } from 'lucide-react';
 
 // Contatos comerciais da P8 Technology — trocar aqui reflete no site todo.
@@ -30,7 +30,7 @@ const ICONES = {
   beef: Beef, truck: Truck, car: Car, activity: Activity, stethoscope: Stethoscope,
   smile: Smile, pill: Pill, bed: Bed, bike: Bike, sofa: Sofa, shirt: Shirt,
   tree: TreePine, hardhat: HardHat, wrench: Wrench, glasses: Glasses, paw: PawPrint,
-  cart: ShoppingCart, route: Route, nexus: Forklift, crm: Kanban, contab: Landmark,
+  cart: ShoppingCart, route: Route, nexus: Forklift, crm: Kanban, contab: Landmark, opus: Factory,
 };
 
 export function IconeSolucao({ nome, className = 'w-6 h-6' }) {

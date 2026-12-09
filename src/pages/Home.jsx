@@ -212,7 +212,7 @@ function SistemasP8() {
           <h2 className="mt-4 text-3xl font-extrabold leading-tight text-white sm:text-4xl">Plataformas desenvolvidas pela P8</h2>
           <p className="mt-4 text-lg leading-relaxed text-slate-400">Tecnologia própria para operações que pedem mais do que um sistema de prateleira, com implantação e suporte feitos pela nossa equipe.</p>
         </div>
-        <div className="mt-10 grid gap-4 md:grid-cols-3">
+        <div className="mt-10 grid gap-4 md:grid-cols-2 lg:grid-cols-4">
           {PRODUTOS.map((p) => (
             <Link key={p.slug} to={`/sistemas/${p.slug}`}
               className="group flex flex-col rounded-2xl border border-white/10 bg-white/5 p-6 transition-colors hover:border-sky-400/60 hover:bg-white/10">

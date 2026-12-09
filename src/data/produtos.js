@@ -57,6 +57,30 @@ export const PRODUTOS = [
     telas: [],
   },
   {
+    slug: 'p8-opus',
+    nome: 'P8 Opus',
+    icone: 'opus',
+    chamada: 'Engenharia e automação industrial',
+    resumo: 'Do orçamento à nota fiscal: propostas, projetos com Gantt, compras por XML, montagem, estoque e faturamento.',
+    acesso: 'https://opus.p8technology.com.br',
+    intro:
+      'Feito para empresas de projetos, automação e montagem industrial. Cada projeto segue um fluxo só: orçamento, cronograma, reserva e compra de materiais, montagem, saída de equipamentos e faturamento, sem planilhas paralelas.',
+    destaques: [
+      { titulo: 'Fluxo integrado', texto: 'Orçamento vira projeto, o projeto puxa as compras e a montagem, e tudo termina no faturamento.' },
+      { titulo: 'Projetos com Gantt', texto: 'Etapas, prazos e responsáveis em cronograma, com o andamento de cada obra à vista.' },
+      { titulo: 'Compras pelo XML', texto: 'Entrada de materiais importando o XML da NF-e, com reserva para cada projeto.' },
+      { titulo: 'Custos sob controle', texto: 'Engenharia de produto, mão de obra e terceirizados somados na proposta e no realizado.' },
+    ],
+    modulos: [
+      { titulo: 'Comercial', itens: ['Clientes e fornecedores com consulta de CNPJ e CEP', 'Propostas com impressão em PDF', 'Engenharia de produto e composição de custos'] },
+      { titulo: 'Projetos', itens: ['Cronograma em Gantt', 'Terceirizados por projeto', 'Montagem e saída de equipamentos'] },
+      { titulo: 'Materiais', itens: ['Estoque e almoxarifado', 'Compras com importação de XML da NF-e', 'Reserva de material por projeto'] },
+      { titulo: 'Faturamento', itens: ['Registro de NFS-e e NF-e', 'Conferência de tributos e retenções', 'Financeiro e controle de recebimentos'] },
+      { titulo: 'Gestão', itens: ['Permissões por perfil', 'Auditoria de alterações', 'Central de ajuda e treinamento no sistema'] },
+    ],
+    telas: [],
+  },
+  {
     slug: 'crm-contab',
     nome: 'CRM Contab',
     icone: 'contab',
